@@ -8,3 +8,5 @@ jobs:
     steps:
       - name: Confirmar que o workflow iniciou
         run: echo "GitHub Actions do MedAgenda funcionando"
+      - name: Verificar Docker Compose
+        run: docker compose version
