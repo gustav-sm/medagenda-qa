@@ -1,0 +1,10 @@
+name: MedAgenda QA
+
+on: [push]
+
+jobs:
+  verificar-ambiente:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirmar que o workflow iniciou
+        run: echo "GitHub Actions do MedAgenda funcionando"
